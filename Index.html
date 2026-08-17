@@ -1,0 +1,798 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+  <title>LEADER NOSMY LE MARKETEUR BOOST</title>
+
+  <meta
+    name="description"
+    content="LEADER NOSMY LE MARKETEUR BOOST - Boostez vos réseaux sociaux rapidement et facilement."
+  >
+
+  <style>
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+    }
+
+    body {
+      font-family: Arial, Helvetica, sans-serif;
+      background: #f5f7fb;
+      color: #111827;
+      min-height: 100vh;
+    }
+
+    a {
+      text-decoration: none;
+      color: inherit;
+    }
+
+    button {
+      font-family: inherit;
+      cursor: pointer;
+    }
+
+    /* =========================
+       HEADER
+    ========================= */
+
+    header {
+      background: #ffffff;
+      border-bottom: 1px solid #e5e7eb;
+      position: sticky;
+      top: 0;
+      z-index: 1000;
+    }
+
+    .header-container {
+      max-width: 1150px;
+      margin: auto;
+      padding: 15px 18px;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 15px;
+    }
+
+    .logo {
+      font-size: 19px;
+      font-weight: 900;
+      color: #111827;
+      line-height: 1.1;
+    }
+
+    .logo span {
+      color: #2563eb;
+    }
+
+    .header-buttons {
+      display: flex;
+      gap: 8px;
+    }
+
+    .btn {
+      border: none;
+      border-radius: 9px;
+      padding: 10px 14px;
+      font-size: 13px;
+      font-weight: 700;
+      transition: 0.2s;
+    }
+
+    .btn-login {
+      background: #eef2ff;
+      color: #2563eb;
+    }
+
+    .btn-register {
+      background: #2563eb;
+      color: white;
+    }
+
+    .btn:hover {
+      transform: translateY(-1px);
+    }
+
+    /* =========================
+       HERO
+    ========================= */
+
+    .hero {
+      background:
+        linear-gradient(135deg, #111827 0%, #1e3a8a 55%, #2563eb 100%);
+      color: white;
+      padding: 65px 18px 70px;
+    }
+
+    .hero-container {
+      max-width: 950px;
+      margin: auto;
+      text-align: center;
+    }
+
+    .badge {
+      display: inline-block;
+      background: rgba(255,255,255,0.13);
+      border: 1px solid rgba(255,255,255,0.2);
+      padding: 8px 14px;
+      border-radius: 30px;
+      font-size: 12px;
+      font-weight: 700;
+      margin-bottom: 20px;
+    }
+
+    .hero h1 {
+      font-size: clamp(31px, 7vw, 60px);
+      line-height: 1.05;
+      font-weight: 900;
+      margin-bottom: 18px;
+    }
+
+    .hero h1 span {
+      color: #93c5fd;
+    }
+
+    .hero p {
+      max-width: 650px;
+      margin: auto;
+      font-size: 16px;
+      line-height: 1.7;
+      color: #dbeafe;
+    }
+
+    .hero-actions {
+      margin-top: 30px;
+      display: flex;
+      justify-content: center;
+      flex-wrap: wrap;
+      gap: 12px;
+    }
+
+    .hero-btn {
+      padding: 14px 22px;
+      border-radius: 10px;
+      font-size: 14px;
+      font-weight: 800;
+      border: none;
+    }
+
+    .hero-primary {
+      background: white;
+      color: #1d4ed8;
+    }
+
+    .hero-secondary {
+      background: rgba(255,255,255,0.12);
+      color: white;
+      border: 1px solid rgba(255,255,255,0.3);
+    }
+
+    /* =========================
+       STATS
+    ========================= */
+
+    .stats {
+      max-width: 1000px;
+      margin: -35px auto 0;
+      padding: 0 18px;
+      position: relative;
+      z-index: 5;
+    }
+
+    .stats-grid {
+      background: white;
+      border-radius: 15px;
+      box-shadow: 0 12px 35px rgba(0,0,0,0.09);
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      overflow: hidden;
+    }
+
+    .stat {
+      padding: 22px 10px;
+      text-align: center;
+      border-right: 1px solid #e5e7eb;
+    }
+
+    .stat:last-child {
+      border-right: none;
+    }
+
+    .stat strong {
+      display: block;
+      font-size: 22px;
+      color: #2563eb;
+      margin-bottom: 5px;
+    }
+
+    .stat span {
+      font-size: 12px;
+      color: #6b7280;
+    }
+
+    /* =========================
+       MAIN
+    ========================= */
+
+    main {
+      max-width: 1150px;
+      margin: auto;
+      padding: 65px 18px;
+    }
+
+    .section-title {
+      text-align: center;
+      margin-bottom: 30px;
+    }
+
+    .section-title h2 {
+      font-size: 28px;
+      margin-bottom: 9px;
+    }
+
+    .section-title p {
+      color: #6b7280;
+      font-size: 14px;
+    }
+
+    /* =========================
+       PLATFORMS
+    ========================= */
+
+    .platform-grid {
+      display: grid;
+      grid-template-columns: repeat(4, 1fr);
+      gap: 15px;
+    }
+
+    .platform {
+      background: white;
+      border: 1px solid #e5e7eb;
+      border-radius: 14px;
+      padding: 22px 15px;
+      text-align: center;
+      transition: 0.2s;
+    }
+
+    .platform:hover {
+      transform: translateY(-4px);
+      box-shadow: 0 10px 25px rgba(0,0,0,0.07);
+    }
+
+    .platform-icon {
+      width: 48px;
+      height: 48px;
+      border-radius: 13px;
+      background: #eff6ff;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      margin: 0 auto 12px;
+      font-size: 23px;
+    }
+
+    .platform h3 {
+      font-size: 15px;
+      margin-bottom: 5px;
+    }
+
+    .platform p {
+      font-size: 12px;
+      color: #6b7280;
+    }
+
+    /* =========================
+       SERVICES
+    ========================= */
+
+    .services {
+      margin-top: 70px;
+    }
+
+    .service-grid {
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      gap: 16px;
+    }
+
+    .service-card {
+      background: white;
+      border-radius: 14px;
+      padding: 23px;
+      border: 1px solid #e5e7eb;
+      transition: 0.2s;
+    }
+
+    .service-card:hover {
+      transform: translateY(-3px);
+      box-shadow: 0 10px 25px rgba(0,0,0,0.06);
+    }
+
+    .service-number {
+      color: #2563eb;
+      font-size: 13px;
+      font-weight: 900;
+      margin-bottom: 12px;
+    }
+
+    .service-card h3 {
+      font-size: 17px;
+      margin-bottom: 8px;
+    }
+
+    .service-card p {
+      color: #6b7280;
+      font-size: 13px;
+      line-height: 1.6;
+    }
+
+    /* =========================
+       CTA
+    ========================= */
+
+    .cta {
+      margin-top: 70px;
+      background: #111827;
+      color: white;
+      border-radius: 18px;
+      padding: 45px 25px;
+      text-align: center;
+    }
+
+    .cta h2 {
+      font-size: 28px;
+      margin-bottom: 12px;
+    }
+
+    .cta p {
+      color: #d1d5db;
+      font-size: 14px;
+      max-width: 600px;
+      margin: auto;
+      line-height: 1.6;
+    }
+
+    .cta button {
+      margin-top: 24px;
+      padding: 14px 25px;
+      border: none;
+      border-radius: 10px;
+      background: #2563eb;
+      color: white;
+      font-weight: 800;
+    }
+
+    /* =========================
+       FOOTER
+    ========================= */
+
+    footer {
+      background: white;
+      border-top: 1px solid #e5e7eb;
+      padding: 25px 18px;
+      text-align: center;
+    }
+
+    footer strong {
+      color: #2563eb;
+    }
+
+    footer p {
+      margin-top: 7px;
+      color: #6b7280;
+      font-size: 12px;
+    }
+
+    /* =========================
+       MOBILE
+    ========================= */
+
+    @media (max-width: 800px) {
+
+      .platform-grid {
+        grid-template-columns: repeat(2, 1fr);
+      }
+
+      .service-grid {
+        grid-template-columns: 1fr;
+      }
+
+      .hero {
+        padding-top: 50px;
+      }
+
+      .hero h1 {
+        font-size: 36px;
+      }
+    }
+
+    @media (max-width: 520px) {
+
+      .header-container {
+        padding: 12px;
+      }
+
+      .logo {
+        font-size: 15px;
+        max-width: 145px;
+      }
+
+      .header-buttons .btn {
+        padding: 9px 10px;
+        font-size: 11px;
+      }
+
+      .stats-grid {
+        grid-template-columns: 1fr;
+      }
+
+      .stat {
+        border-right: none;
+        border-bottom: 1px solid #e5e7eb;
+      }
+
+      .stat:last-child {
+        border-bottom: none;
+      }
+
+      .platform-grid {
+        gap: 10px;
+      }
+
+      .platform {
+        padding: 18px 10px;
+      }
+
+      main {
+        padding-top: 50px;
+      }
+    }
+  </style>
+</head>
+
+<body>
+
+  <!-- =========================
+       HEADER
+  ========================= -->
+
+  <header>
+    <div class="header-container">
+
+      <div class="logo">
+        LEADER NOSMY<br>
+        <span>LE MARKETЕUR BOOST</span>
+      </div>
+
+      <div class="header-buttons">
+        <a href="/login" class="btn btn-login">
+          Connexion
+        </a>
+
+        <a href="/register" class="btn btn-register">
+          Créer un compte
+        </a>
+      </div>
+
+    </div>
+  </header>
+
+
+  <!-- =========================
+       HERO
+  ========================= -->
+
+  <section class="hero">
+
+    <div class="hero-container">
+
+      <div class="badge">
+        🚀 PANEL DE BOOSTAGE SOCIAL MEDIA
+      </div>
+
+      <h1>
+        Boostez vos <span>réseaux sociaux</span>
+        simplement.
+      </h1>
+
+      <p>
+        Bienvenue sur LEADER NOSMY LE MARKETEUR BOOST.
+        Commandez facilement vos services de likes,
+        abonnés, vues et autres services Social Media.
+      </p>
+
+      <div class="hero-actions">
+
+        <a href="/register"
+           class="hero-btn hero-primary">
+          🚀 Créer un compte
+        </a>
+
+        <a href="/login"
+           class="hero-btn hero-secondary">
+          🔐 Se connecter
+        </a>
+
+      </div>
+
+    </div>
+
+  </section>
+
+
+  <!-- =========================
+       STATS
+  ========================= -->
+
+  <section class="stats">
+
+    <div class="stats-grid">
+
+      <div class="stat">
+        <strong>24/7</strong>
+        <span>Service disponible</span>
+      </div>
+
+      <div class="stat">
+        <strong>⚡</strong>
+        <span>Traitement rapide</span>
+      </div>
+
+      <div class="stat">
+        <strong>100%</strong>
+        <span>Commande en ligne</span>
+      </div>
+
+    </div>
+
+  </section>
+
+
+  <!-- =========================
+       MAIN
+  ========================= -->
+
+  <main>
+
+    <!-- PLATFORMS -->
+
+    <section>
+
+      <div class="section-title">
+
+        <h2>Nos plateformes</h2>
+
+        <p>
+          Boostez vos comptes sur les principales plateformes sociales.
+        </p>
+
+      </div>
+
+      <div class="platform-grid">
+
+        <div class="platform">
+
+          <div class="platform-icon">
+            📘
+          </div>
+
+          <h3>Facebook</h3>
+
+          <p>
+            Likes, abonnés et interactions.
+          </p>
+
+        </div>
+
+
+        <div class="platform">
+
+          <div class="platform-icon">
+            🎵
+          </div>
+
+          <h3>TikTok</h3>
+
+          <p>
+            Vues, likes et abonnés.
+          </p>
+
+        </div>
+
+
+        <div class="platform">
+
+          <div class="platform-icon">
+            📸
+          </div>
+
+          <h3>Instagram</h3>
+
+          <p>
+            Followers, likes et engagement.
+          </p>
+
+        </div>
+
+
+        <div class="platform">
+
+          <div class="platform-icon">
+            ▶️
+          </div>
+
+          <h3>YouTube</h3>
+
+          <p>
+            Vues, likes et abonnés.
+          </p>
+
+        </div>
+
+      </div>
+
+    </section>
+
+
+    <!-- SERVICES -->
+
+    <section class="services">
+
+      <div class="section-title">
+
+        <h2>Nos services</h2>
+
+        <p>
+          Des services simples pour développer votre présence en ligne.
+        </p>
+
+      </div>
+
+
+      <div class="service-grid">
+
+        <div class="service-card">
+
+          <div class="service-number">
+            SERVICE 01
+          </div>
+
+          <h3>👍 Likes</h3>
+
+          <p>
+            Augmentez rapidement les interactions
+            sur vos publications.
+          </p>
+
+        </div>
+
+
+        <div class="service-card">
+
+          <div class="service-number">
+            SERVICE 02
+          </div>
+
+          <h3>👥 Abonnés</h3>
+
+          <p>
+            Développez votre communauté sur
+            vos réseaux sociaux.
+          </p>
+
+        </div>
+
+
+        <div class="service-card">
+
+          <div class="service-number">
+            SERVICE 03
+          </div>
+
+          <h3>👁️ Vues</h3>
+
+          <p>
+            Donnez plus de visibilité à vos
+            vidéos et contenus.
+          </p>
+
+        </div>
+
+
+        <div class="service-card">
+
+          <div class="service-number">
+            SERVICE 04
+          </div>
+
+          <h3>🚀 Boost Social Media</h3>
+
+          <p>
+            Une solution pratique pour gérer
+            vos commandes de boostage.
+          </p>
+
+        </div>
+
+
+        <div class="service-card">
+
+          <div class="service-number">
+            SERVICE 05
+          </div>
+
+          <h3>⚡ Livraison rapide</h3>
+
+          <p>
+            Vos commandes sont traitées
+            rapidement après validation.
+          </p>
+
+        </div>
+
+
+        <div class="service-card">
+
+          <div class="service-number">
+            SERVICE 06
+          </div>
+
+          <h3>💳 Paiement local</h3>
+
+          <p>
+            Dépôts disponibles avec les moyens
+            de paiement proposés par la plateforme.
+          </p>
+
+        </div>
+
+      </div>
+
+    </section>
+
+
+    <!-- CTA -->
+
+    <section class="cta">
+
+      <h2>
+        Prêt à booster vos réseaux ?
+      </h2>
+
+      <p>
+        Créez votre compte LEADER NOSMY LE MARKETEUR BOOST
+        et commencez à passer vos commandes.
+      </p>
+
+      <a href="/register">
+        <button>
+          🚀 Commencer maintenant
+        </button>
+      </a>
+
+    </section>
+
+  </main>
+
+
+  <!-- =========================
+       FOOTER
+  ========================= -->
+
+  <footer>
+
+    <strong>
+      LEADER NOSMY LE MARKETEUR BOOST
+    </strong>
+
+    <p>
+      © 2026 — Tous droits réservés.
+    </p>
+
+  </footer>
+
+</body>
+</html>
